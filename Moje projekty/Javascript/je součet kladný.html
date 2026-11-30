@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Je součet kladný</title>
+</head>
+<body>
+    <p id="vysledek"></p>
+    <script>
+        let cislo1 = Number(prompt("zadej první číslo."));
+        let cislo2 = Number(prompt("Zadej druhé číslo:"));
+        let soucet = cislo1 + cislo2;
+        if (soucet > 0) {
+            document.getElementById("vysledek").innerHTML = "Součet je kladný.";
+        } else if (soucet < 0) {
+            document.getElementById("vysledek").innerHTML = "Součet je záporný.";
+        } else {
+            document.getElementById("vysledek").innerHTML = "Součet je nula.";
+        }
+    </script>
+    
+</body>
+</html>
