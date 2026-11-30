@@ -6,12 +6,21 @@
     <title>BMI</title>
 </head>
 <body>
-    <h1 id="vystup"></h1>
+    <h1 id="vystup" style="text-align: center;"></h1>
     <script>
         let hmotnost = Number(prompt("Zadej svou hmotnost v kg:"));
         let vyska = Number(prompt("Zadej svou výšku v metrech:"));
         let bmi = hmotnost / (vyska ** 2);
         document.getElementById("vystup").innerHTML = "Tvoje BMI je " + bmi.toFixed(2);
+        if (bmi < 18.5) {
+            document.getElementById("vystup").innerHTML += " (podváha)";
+        } else if (bmi >= 18.5 && bmi < 25) {
+            document.getElementById("vystup").innerHTML += " (normální váha)";
+        } else if (bmi >= 25 && bmi < 30) {
+            document.getElementById("vystup").innerHTML += " (nadváha)";
+        } else {
+            document.getElementById("vystup").innerHTML += " (obezita)";
+        }
     </script>
 </body>
 </html>
