@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rozhodni, zda je sudé</title>
+</head>
+<body>
+    <h1 id="vystup" style="text-align: center;"></h1>
+    <script>
+        let cislo1 = Number(prompt("Zadej první číslo:"));
+        let cislo2 = Number(prompt("Zadej druhé číslo:"));
+        if (cislo1 % 2 == 0 && cislo2 % 2 == 0) {
+            document.getElementById("vystup").innerHTML = "Obě čísla " + cislo1 + " i " + cislo2 + " jsou sudá.";
+        } else if (cislo1 % 2 == 0) {
+            document.getElementById("vystup").innerHTML = "První číslo " + cislo1 + " je sudé, druhé číslo " + cislo2 + " je liché.";
+        } else if (cislo2 % 2 == 0) {
+            document.getElementById("vystup").innerHTML = "Druhé číslo " + cislo2 + " je sudé, první číslo " + cislo1 + " je liché.";
+        } else if (cislo1 % 2 != 0 && cislo2 % 2 != 0) {
+            document.getElementById("vystup").innerHTML = "Obě čísla " + cislo1 + " i " + cislo2 + " jsou lichá.";
+        } else {
+            document.getElementById("vystup").innerHTML = "Žádné z čísel není sudé ani liché.";
+        }
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudé nebo liché</title>
+</head>
+<body>
+    <h1 id="vystup" style="text-align: center;"></h1>
+    <script>
+        let cislo = Number(prompt("Zadej číslo:"));
+        if (cislo % 2 == 0) {
+            document.getElementById("vystup").innerHTML = "Číslo " + cislo + " je sudé.";
+        } else {
+            document.getElementById("vystup").innerHTML = "Číslo " + cislo + " je liché.";
+        }
+    </script>
+    
+</body>
+</html>
