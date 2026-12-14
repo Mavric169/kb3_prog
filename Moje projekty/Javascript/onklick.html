@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klick</title>
+</head>
+<body>
+    <p id="pozdrav">Ahoj světe!</p>
+
+    <p onclick="zmenBarvu()">Klikni sem pro změnu barvy textu.</p>
+    <script>
+        function zmenBarvu() {
+            if (document.getElementById("pozdrav").style.color === "red") {
+                document.getElementById("pozdrav").style.color = "blue";
+            } else {
+                document.getElementById("pozdrav").style.color = "red";
+            }
+        }
+    </script>
+</body>
+</html>

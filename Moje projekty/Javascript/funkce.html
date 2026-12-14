@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funkce</title>
+</head>
+<body>
+    <h1 id="pozdrav"></h1>
+    <script>
+        let jmeno = prompt("Zadej své jméno:");
+        function pozdrav(jmeno) {
+            return `Ahoj, ${jmeno}!`;
+        }
+        document.getElementById("pozdrav").innerHTML = pozdrav(jmeno).style.color = "blue";
+        let sekunda = Number(prompt("Zadej počet sekund:"));
+        function prevodNaMinuty(sekundy) {
+            return sekundy / 60;
+        }
+        document.getElementById("pozdrav").innerHTML += `<br><br>Počet minut: ${prevodNaMinuty(sekunda)} min`;
+
+
+        //dfbdbcvbb
+
+        function cifernySoucet() {
+            let cislo = Number(prompt("Zadej kladné číslo:"));
+            let soucet = 0;
+            while (cislo > 0) {
+                soucet += cislo % 10;
+                cislo = Math.floor(cislo / 10);
+            }
+            document.write(`Ciferný součet zadaného čísla je: ${soucet}`);
+        }
+        cifernySoucet();
+    </script>
+    
+</body>
+</html>
