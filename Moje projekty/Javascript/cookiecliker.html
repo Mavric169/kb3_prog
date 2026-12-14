@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Clicker</title>
+</head>
+<body>
+    <h1>Cookie Clicker</h1>
+    <p>Klikni na cookie pro získání bodů!</p>
+    <img onclick="zvysSkore()" src="images.jpeg" alt="Cookie" width="200" height="200">
+    <p id="score">Skóre: 0</p>
+    <script>
+        let score = 0;
+        function zvysSkore() {
+            score++;
+            document.getElementById("score").innerHTML = `Skóre: ${score}`;
+        }
+    </script>
+</body>
+</html>
